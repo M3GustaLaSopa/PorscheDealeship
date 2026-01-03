@@ -72,8 +72,7 @@ export default function ContactSection() {
           </button>
 
           <p className="text-[11px] text-neutral-500">
-            Este formulario es demostrativo. Para una implementación real, conectalo a un
-            backend o servicio de formularios.
+            Esta es una demostración. Los datos no serán enviados ni almacenados.
           </p>
         </form>
 
